@@ -1,0 +1,60 @@
+.training-container{
+    padding:40px;
+    background:#f5f7fb;
+    min-height:100vh;
+}
+
+.training-header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.training-header h1{
+    color:#0d47a1;
+    margin-bottom:10px;
+}
+
+.training-header p{
+    max-width:800px;
+    margin:auto;
+    color:#555;
+    line-height:1.7;
+}
+
+.training-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.training-card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.training-card:hover{
+    transform:translateY(-5px);
+}
+
+.training-card h2{
+    color:#1565c0;
+    margin-bottom:10px;
+}
+
+.training-card span{
+    display:inline-block;
+    background:#1976d2;
+    color:white;
+    padding:5px 12px;
+    border-radius:20px;
+    margin-bottom:15px;
+    font-size:14px;
+}
+
+.training-card p{
+    color:#555;
+    line-height:1.6;
+}

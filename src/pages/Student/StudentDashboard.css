@@ -1,0 +1,79 @@
+.student-dashboard {
+    padding: 30px;
+    min-height: calc(100vh - 140px);
+    background: #f4f7fb;
+}
+
+.student-dashboard h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.student-dashboard p {
+    font-size: 17px;
+    color: #6b7280;
+    margin-bottom: 30px;
+}
+
+.quick-access {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 25px;
+    max-width: 550px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e5e7eb;
+}
+
+.quick-access h3 {
+    font-size: 24px;
+    color: #1e3a8a;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.quick-access ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.quick-access li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 0;
+    font-size: 17px;
+    color: #374151;
+    border-bottom: 1px solid #e5e7eb;
+    transition: all 0.3s ease;
+}
+
+.quick-access li:last-child {
+    border-bottom: none;
+}
+
+.quick-access li:hover {
+    color: #2563eb;
+    transform: translateX(5px);
+    cursor: pointer;
+}
+.dashboard-card {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.dashboard-card h2 {
+  margin: 0;
+  color: #0d6efd;
+}
+
+.dashboard-card p {
+  margin-top: 10px;
+  font-weight: bold;
+}

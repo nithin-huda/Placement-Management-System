@@ -1,0 +1,80 @@
+.student-sidebar {
+  width: 260px;
+  height: 100vh;
+  background: #1e3a8a;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  left: 0;
+  top: 0;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.15);
+}
+
+.student-sidebar-logo {
+  text-align: center;
+  padding: 25px 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.student-sidebar-logo h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.student-sidebar-logo p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #dbeafe;
+}
+
+.student-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+  padding: 0 12px;
+}
+
+.student-sidebar nav a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  margin-bottom: 8px;
+  text-decoration: none;
+  color: #ffffff;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.student-sidebar nav a:hover {
+  background: #2563eb;
+}
+
+.student-sidebar nav a.active {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.student-sidebar nav svg {
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .student-sidebar {
+    width: 220px;
+  }
+
+  .student-sidebar nav a {
+    font-size: 15px;
+    padding: 12px;
+  }
+
+  .student-sidebar-logo h1 {
+    font-size: 24px;
+  }
+}
