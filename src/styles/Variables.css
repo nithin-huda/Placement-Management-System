@@ -1,0 +1,13 @@
+:root{
+  --primary:#1E3A8A;
+  --secondary:#2563EB;
+  --success:#10B981;
+  --danger:#EF4444;
+  --warning:#F59E0B;
+
+  --background:#F1F5F9;
+  --card:#FFFFFF;
+  --text:#1F2937;
+
+  --radius:15px;
+}

@@ -1,0 +1,258 @@
+/* ===========================
+   Student Page
+=========================== */
+
+.student-container{
+    padding:25px;
+}
+
+.page-title{
+    font-size:28px;
+    color:#1E3A8A;
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+/* ===========================
+   Form
+=========================== */
+
+.student-form{
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    margin-bottom:25px;
+}
+
+.form-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.form-grid input,
+.form-grid select{
+    width:100%;
+    padding:12px;
+    border:1px solid #d1d5db;
+    border-radius:8px;
+    outline:none;
+    font-size:15px;
+    transition:.3s;
+}
+
+.form-grid input:focus,
+.form-grid select:focus{
+    border-color:#2563EB;
+    box-shadow:0 0 5px rgba(37,99,235,.3);
+}
+
+.button-group{
+    display:flex;
+    gap:15px;
+    margin-top:25px;
+}
+
+.save-btn,
+.clear-btn{
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.save-btn{
+    background:#2563EB;
+    color:white;
+}
+
+.save-btn:hover{
+    background:#1E40AF;
+}
+
+.clear-btn{
+    background:#6B7280;
+    color:white;
+}
+
+.clear-btn:hover{
+    background:#4B5563;
+}
+
+/* ===========================
+   Search
+=========================== */
+
+.student-search{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    gap:20px;
+}
+
+.search-container{
+    flex:1;
+    display:flex;
+    align-items:center;
+    background:#fff;
+    padding:12px 18px;
+    border-radius:8px;
+    box-shadow:0 5px 12px rgba(0,0,0,.08);
+}
+
+.search-icon{
+    color:#2563EB;
+}
+
+.search-container input{
+    border:none;
+    outline:none;
+    margin-left:10px;
+    width:100%;
+    font-size:15px;
+}
+
+.refresh-btn{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    background:#2563EB;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.refresh-btn:hover{
+    background:#1E40AF;
+}
+
+/* ===========================
+   Table
+=========================== */
+
+.table-container{
+    background:white;
+    border-radius:12px;
+    overflow:auto;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.student-table{
+    width:100%;
+    border-collapse:collapse;
+    min-width:1200px;
+}
+
+.student-table th{
+    background:#2563EB;
+    color:white;
+    padding:15px;
+    text-align:left;
+}
+
+.student-table td{
+    padding:15px;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.student-table tr:hover{
+    background:#f8fafc;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+
+.edit-btn,
+.delete-btn{
+    border:none;
+    padding:8px 12px;
+    border-radius:6px;
+    cursor:pointer;
+    margin-right:8px;
+    color:white;
+    transition:.3s;
+}
+
+.edit-btn{
+    background:#10B981;
+}
+
+.edit-btn:hover{
+    background:#059669;
+}
+
+.delete-btn{
+    background:#EF4444;
+}
+
+.delete-btn:hover{
+    background:#DC2626;
+}
+
+/* ===========================
+   Status
+=========================== */
+
+.status{
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.placed{
+    background:#DCFCE7;
+    color:#166534;
+}
+
+.process{
+    background:#FEF3C7;
+    color:#92400E;
+}
+
+.notplaced{
+    background:#FEE2E2;
+    color:#991B1B;
+}
+
+/* ===========================
+   No Data
+=========================== */
+
+.no-data{
+    text-align:center;
+    padding:25px;
+    color:#6B7280;
+    font-weight:600;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+    .student-search{
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .button-group{
+        flex-direction:column;
+    }
+
+    .save-btn,
+    .clear-btn{
+        width:100%;
+    }
+
+}

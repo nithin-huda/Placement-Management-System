@@ -1,0 +1,47 @@
+.layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f4f7fb;
+}
+
+.layout.no-sidebar {
+    display: block;
+}
+
+/* Sidebar */
+
+.with-sidebar {
+    display: flex;
+}
+
+/* Main Content */
+
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+/* Page */
+
+.page-content {
+    flex: 1;
+    padding: 25px;
+    background: #f4f7fb;
+    overflow-y: auto;
+}
+
+/* Mobile */
+
+@media (max-width: 992px) {
+
+    .layout {
+        flex-direction: column;
+    }
+
+    .main-content {
+        width: 100%;
+    }
+
+}

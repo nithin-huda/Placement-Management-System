@@ -1,0 +1,87 @@
+.sidebar {
+    width: 260px;
+    min-height: 100vh;
+    background: #1e3a8a;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.1);
+}
+
+.sidebar-logo {
+    text-align: center;
+    padding: 25px 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.sidebar-logo h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.sidebar-logo p {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    padding: 15px 0;
+}
+
+.sidebar nav a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.sidebar nav a:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.menu-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding: 14px 20px;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.menu-title:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.menu-title span {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.submenu {
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+}
+
+.submenu a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    color: white;
+    text-decoration: none;
+}
+
+.submenu a:hover {
+    background: rgba(255,255,255,0.1);
+    border-radius: 6px;
+}
