@@ -1,6 +1,7 @@
 import axios from "axios";
+import { getApiUrl } from "./apiConfig";
 
-const BASE_URL = "http://localhost:8080/certificate";
+const BASE_URL = getApiUrl("certificate");
 
 export const getAllCertificates = () =>
   axios.get(`${BASE_URL}/all`);

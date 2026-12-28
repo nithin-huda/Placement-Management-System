@@ -1,6 +1,7 @@
 import axios from "axios";
+import { getApiUrl } from "./apiConfig";
 
-const BASE_URL = "http://localhost:8080/admin";
+const BASE_URL = getApiUrl("admin");
 
 export const getAllAdmins = () => {
   return axios.get(`${BASE_URL}/all`);

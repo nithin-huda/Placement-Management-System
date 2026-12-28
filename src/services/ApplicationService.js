@@ -1,6 +1,7 @@
 import axios from "axios";
+import { getApiUrl } from "./apiConfig";
 
-const BASE_URL = "http://localhost:8080/application";
+const BASE_URL = getApiUrl("application");
 
 export const saveApplication = (application) =>
   axios.post(`${BASE_URL}/save`, application);

@@ -1,11 +1,12 @@
 import axios from "axios";
+import { getApiUrl } from "./apiConfig";
 
-const STUDENT_URL = "http://localhost:8080/student";
-const USER_URL = "http://localhost:8080/user";
-const COLLEGE_URL = "http://localhost:8080/college";
-const PLACEMENT_URL = "http://localhost:8080/placement";
-const CERTIFICATE_URL = "http://localhost:8080/certificate";
-const RECRUITER_URL = "http://localhost:8080/recruiter"; // Add this
+const STUDENT_URL = getApiUrl("student");
+const USER_URL = getApiUrl("user");
+const COLLEGE_URL = getApiUrl("college");
+const PLACEMENT_URL = getApiUrl("placement");
+const CERTIFICATE_URL = getApiUrl("certificate");
+const RECRUITER_URL = getApiUrl("recruiter");
 
 export const getStudents = () =>
   axios.get(`${STUDENT_URL}/all`);

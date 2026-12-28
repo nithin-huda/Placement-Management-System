@@ -83,7 +83,10 @@ function Login() {
       }
     } catch (error) {
       console.error(error);
-      alert("Unable to connect to server.");
+      alert(
+        "Unable to connect to the backend server.\n\n" +
+        "Start the API on http://localhost:8080, or set VITE_API_BASE_URL to your backend URL."
+      );
     }
   };
 

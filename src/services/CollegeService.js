@@ -1,6 +1,7 @@
 import axios from "axios";
+import { getApiUrl } from "./apiConfig";
 
-const BASE_URL = "http://localhost:8080/college";
+const BASE_URL = getApiUrl("college");
 
 export const getAllColleges = () =>
   axios.get(`${BASE_URL}/all`);
